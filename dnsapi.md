@@ -2682,6 +2682,12 @@ See:  [DNS API Dev Guide](https://github.com/Neilpang/acme.sh/wiki/DNS-API-Dev-G
 
 -----------------------------------
 
+# Using Oracle Cloud Infrastructure DNS
+
+See <https://github.com/acmesh-official/acme.sh/wiki/Using-Oracle-Cloud-Infrastructure-DNS>
+
+-----------------------------------
+
 **More APIs coming soon...**
 
 # Use lexicon DNS API
