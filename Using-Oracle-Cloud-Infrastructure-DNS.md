@@ -1,5 +1,3 @@
-# Using Oracle Cloud Infrastructure DNS
-
 The Oracle Cloud Infrastructure (OCI) DNS service lets you
 [create and manage public and private DNS zones][DNS] in an OCI tenancy.
 The DNS Service provides each tenancy with a limit of 1,000 zones and 25,000
