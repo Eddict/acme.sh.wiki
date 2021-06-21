@@ -11,7 +11,12 @@ acme.sh --issue  -d example.com  -d www.example.com ........
 
 
 
+Please register a free account at www.ssl.com, and then get your EAB Credentials:
 
+https://www.ssl.com/guide/ssl-tls-certificate-issuance-and-revocation-with-acme/#ftoc-heading-2
+
+
+Next:
 
 1.  Register an account:
 
