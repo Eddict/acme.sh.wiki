@@ -6,7 +6,7 @@ No wildcard certs.
 
 
 ```
-acme.sh --issue  -d example.com  -d www.example.com ........
+acme.sh  --server ssl.com   --issue  -d example.com  -d www.example.com ........
 ```
 
 
