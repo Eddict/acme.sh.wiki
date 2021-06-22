@@ -2649,7 +2649,7 @@ Please report any issue to https://github.com/acmesh-official/acme.sh/issues/345
 
 Export your username/password as environment variables:
 ```
-export AZION_Username="user@example.com"
+export AZION_Email="user@example.com"
 export AZION_Password="password"
 ```
 
