@@ -9,6 +9,7 @@ The supported short names are:
 | buypass  | https://api.buypass.com/acme/directory  | 
 | buypass_test |  https://api.test4.buypass.no/acme/directory |
 | zerossl | https://acme.zerossl.com/v2/DV90  |
+| sslcom | https://acme.ssl.com/sslcom-dv-rsa, https://acme.ssl.com/sslcom-dv-ecc  |
 
 
 The short name will be treated as the same as the URL:
