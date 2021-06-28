@@ -54,10 +54,6 @@ Q&A:
     ```
 
 
-There is a comparison: ZeroSSL VS Letsencrypt: 
+There is a comparison: ZeroSSL vs Let's Encrypt:
 
-https://zerossl.com/features/acme/
-
-
-
-
+https://zerossl.com/letsencrypt-alternative/
