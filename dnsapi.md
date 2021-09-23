@@ -2703,6 +2703,8 @@ acme.sh --issue --dns dns_veesp -d example.com -d www.example.com
 
 The `VEESP_User` and `VEESP_Password` will be saved in `~/.acme.sh/account.conf` and will be reused when needed.
 
+Please report any issue to [https://github.com/acmesh-official/acme.sh/issues/3712](https://github.com/acmesh-official/acme.sh/issues/3712)
+
 
 # Use custom API
 
