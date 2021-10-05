@@ -63,3 +63,12 @@ $ vi /etc/crontab
 ```
 
 HTH
+
+## CA Cert Configuration
+My router's firmware, SRM version 1.2.5-8227 Update 2, requires the following additional web server configuration lines to make the above work. I added the lines to `/etc/httpd/conf/extra/httpd-ssl.conf-cipher`.
+```
+SSLCACertificatePath "/usr/syno/etc/ssl/ssl.crt"
+SSLCACertificateFile "/usr/syno/etc/ssl/ssl.crt/ca.crt"
+```
+
+Reload the web server using the post-hook command above after adding the lines.
