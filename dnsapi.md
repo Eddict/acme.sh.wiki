@@ -2736,7 +2736,7 @@ Please report any issue to [https://github.com/acmesh-official/acme.sh/issues/37
 
 !!! IMPORTANT: Make sure the verson of ISPMan supports TXT records !!!
 
-The `dns_ispman.sh` api Adds & Deletes domain TXT records by authenticating into the [ISPMan](http://ispman.sourceforge.net/) Customer Control Panel and executing HTTP POST & GET requests.
+The `dns_ispman.sh` api Adds & Deletes domain TXT records by authenticating into the [ISPMan](http://ispman.sourceforge.net/) Customer Control Panel and executing related HTTP POST & GET requests.
 
 The `dns_ispman.sh` api requires your `<domain>` and `<passwd>` for authentication:
 ```sh
