@@ -8,10 +8,10 @@ https://letsencrypt.org/docs/staging-environment/
 
     There are 2 chains provided:
 
-    |   Name            |  Default  |
-    |-------------------|-----------|
-    |   "(STAGING) Pretend Pear X1" | Yes       |
-    |   "(STAGING) Bogus Broccoli X2" |   No     |
+    |   Name                        |  Default |
+    |-------------------------------|----------|
+    |   (STAGING) Pretend Pear X1   |  Yes     |
+    |   (STAGING) Bogus Broccoli X2 |   No     |
 
     You select the ca like:
 ```
