@@ -2713,7 +2713,7 @@ Then set your username, api token and hostname:
 ```
 export cPanel_Username=username
 export cPanel_Apitoken=apitoken
-export cPanel_Hostname=hostname
+export cPanel_Hostname=https://hostname:port
 ```
 example
 
