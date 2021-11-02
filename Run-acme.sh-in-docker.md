@@ -20,7 +20,7 @@ So, Here "acme.sh in docker" comes.
 docker run --rm neilpang/acme.sh
 ```
 
-# 2. Use as an executable:
+# 2. Used as an executable:
 
 ```sh
 docker run --rm  -it  \
