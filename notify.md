@@ -481,11 +481,9 @@ The PUSHBULLET_TOKEN and PUSHBULLET_DEVICE will be saved in ~/.acme.sh/account.c
 
 ## 15. Set notification for feishu.cn(飞书)
 
-Send notification to feishu group via webhook api.
-First create a group robot, get your webhook url, and set a keyword.
+Send notification to feishu group via webhook api. First create a group robot, get your webhook url, and set a keyword.
 
-推送通知到飞书群聊天机器人. 
-先在群设置中添加一个群机器人，获得 webhook 地址，并设置一个关键字（目前暂不支持签名模式）。
+推送通知到飞书群聊天机器人。先在群设置中添加一个群机器人，获得 webhook 地址，并设置一个关键字（目前暂不支持签名模式）。
 
 API说明：https://open.feishu.cn/document/ukTMukTMukTM/ucTM5YjL3ETO24yNxkjN
 
