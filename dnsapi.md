@@ -1452,9 +1452,7 @@ Note your Api Key (aka "Update Key") displayed at ddnss.de and export in DDNSS_T
 ```
 export DDNSS_Token="e4155767few8erwf59353633tz342ce85werddc99432"
 ```
-**Note: You will only have one token, even if you have multiple Hosts with DDNSS under your account. / this is not correct**
-**You need to generate a new Update Key for each Cert you want to issue/create. If an Update key is used you cannot use it anymore.**
-**Every Domain or Cert Creation needs its own Update Key.**
+**Note: Every Cert needs it own Update Key, if you already use the Update Key please generate a new one and export to DDNSS_Token before issue a new Cert. **
 
 
 After that you can issue a new certificate:
