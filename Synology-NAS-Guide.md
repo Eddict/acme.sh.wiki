@@ -85,7 +85,7 @@ $ export SYNO_Port="5001"
 # Please be aware that the empty string only works if you haven't added/changed the description for
 # the default certificate. If you have, you'll need to specify the description here.
 $ export SYNO_Certificate=""
-$ ./acme.sh --insecure --deploy --home . -d "$CERT_DOMAIN" --deploy-hook synology_dsm
+$ ./acme.sh --deploy --insecure --home . -d "$CERT_DOMAIN" --deploy-hook synology_dsm
 ```
 
 ### Deploying additional certificates
