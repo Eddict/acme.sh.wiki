@@ -43,7 +43,7 @@ acme.sh  --toPkcs  -d <domain>  [--password pfx-password]
 
 ## 4. How to run on Windows with Cygwin or git bash.
 1) Download cygwin installer: setup-x86.exe  or setup-x86_64.exe
-from: https://cygwin.com/
+from: [https://cygwin.com/](https://linkify.me/FnDqY9u)
 
 2) In the installer, select: Net: `curl` and Net: `socat` to install.
 
