@@ -234,8 +234,8 @@ The `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY` and `AWS_DNS_SLOWRATE` will be 
 
 ## 11. Use Aliyun domain API to automatically issue cert
 
-First you need to login to your Aliyun account to get your API key.
-[https://ak-console.aliyun.com/#/accesskey](https://ak-console.aliyun.com/#/accesskey)
+First you need to login to your Aliyun account to get your RAM API key.
+[https://ram.console.aliyun.com/users](https://ram.console.aliyun.com/users)
 
 ```
 export Ali_Key="sdfsdfsdfljlbjkljlkjsdfoiwje"
