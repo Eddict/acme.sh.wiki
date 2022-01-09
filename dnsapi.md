@@ -2771,7 +2771,7 @@ Ok, let's issue a cert now:
 acme.sh --issue --dns dns_dnshome -d subdomain.ddnsdomain.tld
 ```
 
-The `DNSHOME_Subdomain` and `DNSHOME_SubdomainPassword` will be saved in `~/.acme.sh/account.conf` and will be reused when needed.
+The `DNSHOME_Subdomain` and `DNSHOME_SubdomainPassword` will be saved in the domain conf and will be reused when needed.
 
 Please report any issue to [https://github.com/acmesh-official/acme.sh/issues/3819](https://github.com/acmesh-official/acme.sh/issues/3819)
 
