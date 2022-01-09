@@ -515,3 +515,12 @@ export BARK_GROUP=ACME
 
 acme.sh --set-notify --notify-hook bark
 ```
+
+## 17. Set notification for Gotify
+
+TODO
+
+
+
+
+
