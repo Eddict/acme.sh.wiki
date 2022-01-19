@@ -571,8 +571,6 @@ Please note that since DuckDNS uses StartSSL as their cert provider, thus
 acme.sh --insecure --issue --dns dns_duckdns -d mydomain.duckdns.org
 ```
 
-For issues, please report to https://github.com/raidenii/acme.sh/issues.
-
 ## 28. Use Name.com API
 
 Create your API token here: https://www.name.com/account/settings/api
