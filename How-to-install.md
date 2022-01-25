@@ -1,5 +1,5 @@
-_`# Update your Linux repo with latest CA bundle and patches from System Update else some issues will occur when generating your free SSL. Once Completed then begin the below procedure`_
-### you can run 
+> Update your Linux repo with latest CA bundle and patches from System Update else some issues will occur when generating your free SSL. Once Completed then begin the below procedure
+- > you can run 
 if centos:
 `yum update ca-certificates`
 
