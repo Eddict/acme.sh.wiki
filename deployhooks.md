@@ -181,13 +181,13 @@ export DEPLOY_SSH_FULLCHAIN="/var/lib/unifi/unifi.example.com.cer"
 export DEPLOY_SSH_REMOTE_CMD="DIR=/var/lib/unifi && FQDN=unifi.example.com \
  && openssl pkcs12 -export \
    -inkey $DIR/$FQDN.key -in $DIR/$FQDN.cer -out $DIR/$FQDN.p12 \
-   -name ubnt -password pass:aircontrolenterprise \
+   -name unifi -password pass:aircontrolenterprise \
  && keytool -delete -alias unifi -keystore $DIR/keystore \
    -deststorepass aircontrolenterprise \
  && keytool -importkeystore -deststorepass aircontrolenterprise \
    -destkeypass aircontrolenterprise \
    -destkeystore $DIR/keystore -srckeystore /$DIR/$FQDN.p12 \
-   -srcstoretype PKCS12 -srcstorepass temppass -alias ubnt -noprompt \
+   -srcstoretype PKCS12 -srcstorepass aircontrolenterprise -alias unifi -noprompt \
  && chown -R unifi:unifi $DIR/keystore
  && service unifi restart"
 export DEPLOY_SSH_MULTI_CALL="yes"
