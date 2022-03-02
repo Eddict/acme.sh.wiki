@@ -2538,7 +2538,7 @@ To issue a wildcard cert:
 ```
 
 ## 124. Use Simply.com API
-Export your credentials, you will find your API key by logging in to your Simply.com account:
+Export your credentials, you will find your API key by logging in to your Simply.com account [here](https://www.simply.com/controlpanel/account/):
 
 ```sh
 export SIMPLY_AccountName=<Your accountname>
