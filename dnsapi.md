@@ -2929,7 +2929,7 @@ To issue a wildcard certificate, execute:
 ```
 
 The `GEOSCALING_Username` and `GEOSCALING_Password` will be saved in `~/.acme.sh/account.conf` and will be reused when needed.
-
+Report bugs [at this ](https://github.com/acmesh-official/acme.sh/issues/3969).
 
 # ##################
 # Use custom API
