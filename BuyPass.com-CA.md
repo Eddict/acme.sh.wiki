@@ -1,6 +1,6 @@
 See https://github.com/Neilpang/acme.sh/pull/1989
 
-Thanks to  www.buypass.com
+Thanks to  [www.buypass.com](https://www.buypass.com/)
 
 https://www.buypass.com/ssl/resources/go-ssl-technical-specification
 
