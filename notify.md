@@ -550,7 +550,7 @@ Ok, let's set notification hook:
 acme.sh --set-notify  --notify-hook discord
 ```
 
-The `DISCORD_WEBHOOK_URL`, `DISCORD_CHANNEL` and `DISCORD_USERNAME` will be saved in ~/.acme.sh/account.conf and will be reused when needed.
+The `DISCORD_WEBHOOK_URL`, `DISCORD_AVATAR_URL` and `DISCORD_USERNAME` will be saved in ~/.acme.sh/account.conf and will be reused when needed.
 
 
 
