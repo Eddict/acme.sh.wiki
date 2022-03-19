@@ -35,7 +35,7 @@ wget -O -  https://raw.githubusercontent.com/acmesh-official/acme.sh/master/acme
 ```
 git clone https://github.com/acmesh-official/acme.sh.git
 cd acme.sh
-./acme.sh --install -m my@example.com --cert-home /etc/letsencrypt/live
+./acme.sh --install -m my@example.com
 ```
 
 
