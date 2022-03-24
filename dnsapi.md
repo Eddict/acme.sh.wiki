@@ -2907,7 +2907,7 @@ To issue a wildcard certificate, execute:
 
 Please report any issue at [Eagle3386/acme.sh/issues](https://github.com/Eagle3386/acme.sh/issues).
 
-## 143. Use Geoscaling.com DNS2
+## 144. Use Geoscaling.com DNS2
 
 Create an account at [Geoscaling](https://www.geoscaling.com/).
 
@@ -2931,7 +2931,7 @@ To issue a wildcard certificate, execute:
 The `GEOSCALING_Username` and `GEOSCALING_Password` will be saved in `~/.acme.sh/account.conf` and will be reused when needed.
 Report bugs [at this issue](https://github.com/acmesh-official/acme.sh/issues/3969).
 
-## 144. Use fornex.com API
+## 145. Use fornex.com API
 
 Get an API key in your fornex.com account page. Then
 
