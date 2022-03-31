@@ -10,7 +10,7 @@ The supported short names are:
 | buypass_test |  https://api.test4.buypass.no/acme/directory | https://github.com/acmesh-official/acme.sh/wiki/BuyPass.com-CA |
 | zerossl | https://acme.zerossl.com/v2/DV90  | https://github.com/acmesh-official/acme.sh/wiki/ZeroSSL.com-CA |
 | sslcom | https://acme.ssl.com/sslcom-dv-rsa, https://acme.ssl.com/sslcom-dv-ecc  | |
-| google | https://dv.acme-v02.api.pki.goog/directory |  https://github.com/acmesh-official/acme.sh/wiki/Google-public-CA |
+| google | https://dv.acme-v02.api.pki.goog/directory |  https://github.com/acmesh-official/acme.sh/wiki/Google-Public-CA |
 | googletest |  https://dv.acme-v02.test-api.pki.goog/directory | https://github.com/acmesh-official/acme.sh/wiki/Google-public-CA | 
 
 
