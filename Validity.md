@@ -40,14 +40,6 @@ acme.sh  --issue  -d example.com --dns dns_cf   --valid-to  "+30h"
 Please be careful about the format,  there are only `+*d` (for days) and `+*h` (for hours) supported for now. Any other format will not be accepted.
 
 
-## If the lifetime is measured in hours,  you need to change the default crontab to run `acme.sh` every an hour:
-
-```
-0 * * * * "/root/.acme.sh"/acme.sh --cron --home "/root/.acme.sh" > /dev/null
-```
-
-
-
 
 
 
@@ -96,6 +88,13 @@ acme.sh  --issue  -d example.com --dns dns_cf   --valid-from  "+2h"  --valid-to 
 ```
 
 
+
+
+### 4. If the lifetime is measured in hours,  you need to change the default crontab to run `acme.sh` every an hour:
+
+```
+0 * * * * "/root/.acme.sh"/acme.sh --cron --home "/root/.acme.sh" > /dev/null
+```
 
 
 
