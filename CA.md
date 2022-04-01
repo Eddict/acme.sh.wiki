@@ -1,7 +1,7 @@
 Compare the features supported by the known CAs:
 
 |     CA      |  MaxLifetime | ECC  | Domain Count | Wildcard | NotAfter | 
-|-------------| ---------- --|------|--------------|----------|----------|
+|-------------| -------------|------|--------------|----------|----------|
 | Letsencrypt |      90      |  Yes |     100      |   Yes    |  No      |
 | Zerossl     |      90      |  Yes |     100      |   Yes    |  Yes     |
 | Google      |      90      |  Yes |     100      |   Yes    |  Yes     |
