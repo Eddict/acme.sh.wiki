@@ -58,4 +58,4 @@ There is a comparison: ZeroSSL vs Let's Encrypt:
 
 https://zerossl.com/letsencrypt-alternative/
 
-In addition, Let’s Encrypt can issue EC certificates, while ZeroSSL.com cannot.
+
