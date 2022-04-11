@@ -56,19 +56,8 @@ The `DP_Id` and `DP_Key` will be saved in `~/.acme.sh/account.conf` and will be 
 
 ## 3. Use CloudXNS.com domain API to automatically issue cert
 
-First you need to login to your CloudXNS account to get your API Key and Secret.
+~~Removed~~
 
-```sh
-export CX_Key="1234"
-export CX_Secret="sADDsdasdgdsf"
-```
-
-Ok, let's issue a cert now:
-```sh
-./acme.sh --issue --dns dns_cx -d example.com -d www.example.com
-```
-
-The `CX_Key` and `CX_Secret` will be saved in `~/.acme.sh/account.conf` and will be reused when needed.
 
 
 ## 4. Use GoDaddy.com domain API to automatically issue cert
