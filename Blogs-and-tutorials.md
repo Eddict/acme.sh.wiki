@@ -111,13 +111,14 @@ Here are some blogs that may help you:
 1. https://cadrspace.ru/w/index.php/Let's_Encrypt
 1. http://blog.chudik.pro/it/15.html
 
-
 ## Polish 
 1. https://holas.pl/2016/02/24/zabezpiecz-swoja-strone-www-za-darmo-certyfikatem-ssl-od-lets-encrypt/
 
+## Indonesian
+1. [Cara memasang ZeroSSL + Renew Otomatis di Netlify dan BunnyCDN (pakai acme.sh)](https://farrel.franqois.id/cara-memasang-zerossl-di-netlify-bunnycdn/)
+
 ## Italian 
 1. https://kb.kurgan.org/LetsEncrypt
-
 
 ## Japanese
 1. https://http2.try-and-test.net/acme_sh.html
