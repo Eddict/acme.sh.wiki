@@ -18,7 +18,7 @@ acme.sh --uninstall
 sudo su
 
 #install again for root user
-curl https://get.acme.sh | sh
+curl https://get.acme.sh | sh -s email=my@example.com
 
 #use it
 bash
