@@ -132,9 +132,9 @@ Here are some blogs that may help you:
 1. https://www.strachota.net/category/bezpecnost
 
 ## German
-1. https://hilfreiche-server.tips/index.php/blog/proxmox-4-absichern-mit-lets-encrypt-ssl-zertifikat
 1. http://adminforge.de/webserver/lets-encrypt-via-acme-sh-fuer-apache-und-nginx/
 1. https://blog.sengotta.net/lets-encrypt-dns-validation-mit-ovh-domain-nutzen/
+1. http://blog.antiblau.de/2016/10/21/letsencrypt-mit-acme-sh-und-lighttpd/
 
 ## Spanish
 1. http://sinanimodelucro.net/lang/en/2016/07/10/acme-sh-facil-no-tanto-en-centos-5/
