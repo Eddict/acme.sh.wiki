@@ -1,6 +1,7 @@
 Here are some blogs that may help you:
 
 ## 中文
+1. [使用 acme.sh 配置自动续签 SSL 证书](https://u.sb/acme-sh-ssl/)
 1. [部署 使用 acme.sh 给 Nginx 安装 Let’ s Encrypt 提供的免费 SSL 证书](https://ruby-china.org/topics/31983)
 1. [使用acme.sh快速搭建https](https://www.zoulei.net/2017/03/05/acme.sh_quick_start/)
 1. [快速配置 HTTPS](https://blog.mynook.info/post/fast-way-to-configure-a-https-site)
