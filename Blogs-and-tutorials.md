@@ -116,7 +116,7 @@ Here are some blogs that may help you:
 1. https://holas.pl/2016/02/24/zabezpiecz-swoja-strone-www-za-darmo-certyfikatem-ssl-od-lets-encrypt/
 
 ## Indonesian
-1. [Cara memasang ZeroSSL + Renew Otomatis di Netlify dan BunnyCDN (pakai acme.sh)](https://farrel.franqois.id/cara-memasang-zerossl-di-netlify-bunnycdn/)
+1. [Cara memasang ZeroSSL + Renew Otomatis di Netlify, BunnyCDN, cPanel dan DirectAdmin (pakai acme.sh)](https://farrel.franqois.id/cara-memasang-zerossl-di-netlify-bunnycdn-cpanel-directadmin/)
 
 ## Italian 
 1. https://kb.kurgan.org/LetsEncrypt
