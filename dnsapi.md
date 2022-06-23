@@ -2926,6 +2926,24 @@ To issue a wildcard certificate, execute:
 ./acme.sh --issue --dns dns_fornex -d example.com -d '*.example.com'
 ```
 
+## 146. Use DNS.Services API
+
+Use your credentials
+
+    export DnsServices_Username=user@example.com
+    export DnsServices_Password=YouPassword
+
+
+To issue a cert, run command:
+
+    ./acme.sh --issue --dns dns_dnsservices -d example.com
+
+
+To issue a wildcard certificate, run command:
+
+    ./acme.sh --issue --dns dns_dnsservices -d example.com -d '*.example.com'
+
+
 # ##################
 # Use custom API
 
