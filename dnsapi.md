@@ -2195,8 +2195,8 @@ To issue a cert:
 ## 107. Use dyndnsfree.de API
 
 ```sh
-export df_user="XXX"
-export df_password="XXX"
+export DF_user="XXX"
+export DF_password="XXX"
 ```
 
 To issue a cert:
