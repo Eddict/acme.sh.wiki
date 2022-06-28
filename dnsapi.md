@@ -362,6 +362,9 @@ To issue a cert:
 
 The `CY_Username`, `CY_Password` and `CY_OTP_Secret` will be saved in `~/.acme.sh/account.conf` and will be reused when needed.
 
+## 17. Use Domain-Offensive/Resellerinterface/Domainrobot API
+
+~~Removed~~
 
 ## 18. Use Gandi LiveDNS API
 
