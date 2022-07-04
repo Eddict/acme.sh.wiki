@@ -528,8 +528,8 @@ Send notification to workwx group via webhook api. First create a group robot, g
 API说明：https://developer.work.weixin.qq.com/document/path/91770
 
 ```sh
-export WEIXIN_WORK_WEBHOOK ='https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=693a91f6-7xxx-4bc4-97a0-0ec2sifa5aaa'
-export WEIXIN_WORK_KEYWORD =acme
+export WEIXIN_WORK_WEBHOOK='https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=693a91f6-7xxx-4bc4-97a0-0ec2sifa5aaa'
+export WEIXIN_WORK_KEYWORD=acme
 
 acme.sh --set-notify --notify-hook weixin_work
 ```
