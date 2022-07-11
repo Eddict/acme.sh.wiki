@@ -2243,7 +2243,7 @@ in order to avoid multiple `get_zone_id` requests two months later.
 
 > If you're not already using the new "gases" name servers (hydrogen, oxygen and helium)
 > don't forget to change the domain's whois ns section to them and wait about 24-48 Hours.
-> See [Hetzner wiki](https://wiki.hetzner.de/index.php/What_has_changed).
+> See [Hetzner wiki](https://docs.hetzner.com/dns-console/dns/general/what-has-changed).
 
 ## 111. Use kapper.net DNS API
 Contact kapper.net support via support@kapper.net to get your kapper.net DNS Panel API Key and Secret.
