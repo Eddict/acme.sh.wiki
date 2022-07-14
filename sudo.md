@@ -11,7 +11,7 @@ If you need root,  please `su` to root first, and then install acme.sh and use i
 
 ```sh
 
-#unstall for current user
+#uninstall for current user
 acme.sh --uninstall
 
 #change to root
