@@ -1,1 +1,0 @@
-acme.sh  --issue -d saverip.cf -k ec-256 --webroot  /var/www/html
