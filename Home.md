@@ -7,7 +7,7 @@ Here is the wiki page for acme.sh
 
 ## 1. How to install
 
-https://github.com/acmesh-official/acme.sh/wiki/How-to-install
+[Download for Windows](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
 
 ## 2.  How to use in Proxmox ?
 
