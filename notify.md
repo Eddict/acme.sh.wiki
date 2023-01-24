@@ -22,6 +22,7 @@ To configure notifications, use the `--set-notify` argument. This will send test
 
   --notify-hook   [hookname]        Set the notify hook
 
+  --notify-source                   Set the server name in the notification message
 
 ```
 
@@ -38,6 +39,10 @@ acme.sh --set-notify  [--notify-hook mailgun]
 
 acme.sh --set-notify  [--notify-level 2]
 acme.sh --set-notify  [--notify-mode 0]
+
+
+acme.sh --set-notify  [--notify-source myservername ]
+
 
 ```
 
