@@ -1602,6 +1602,7 @@ To issue a wildcard certificate, run command:
 
 ## 154. Use dynadot DNS API
 PENDING Pull Request: https://github.com/acmesh-official/acme.sh/pull/4510
+
 **Please read the comments in `dnsapi/dns_dynadot.sh` to understand the issues and limitations with dynadot's api before reporting any bugs and for more information on the options below**
 Login to to your dynadot account and create an api token
 ```sh
