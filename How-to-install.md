@@ -9,7 +9,6 @@ Install https://github.com/acmesh-official/acme.sh
 
 ```
 curl https://get.acme.sh | sh -s email=my@example.com
-
 ```
 
 or
