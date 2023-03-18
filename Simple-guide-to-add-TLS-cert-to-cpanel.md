@@ -64,6 +64,12 @@ If this domain has alias/parked domains, include those with additional `-d` para
 
     acme.sh --issue --webroot ~/public_html -d example.com -d www.example.com --staging
 
+**Note that the above test certificate would Issue ECC certificates which may get stored in your directory `/home/CPANEL_USERNAME/.acme.sh/domain.com_ecc`, and may cause your SSL issued but not working**
+Instead, use this method to test certificates for (RSA2048),(RSA3072) or (RSA4096)
+
+   
+    acme.sh --issue --webroot ~/public_html -d example.com -d www.example.com --keylength 2048 --staging
+
 Ensure that this step is successful. If you encountered an error, ensure that the webroot is correct, or try to run acme.sh with `--debug 2` for further information.
 
 
@@ -71,6 +77,12 @@ Ensure that this step is successful. If you encountered an error, ensure that th
 Use the same parameters as for your test certificate, except replace `--staging` with `--force`:
 
     acme.sh --issue --webroot ~/public_html -d _EXAMPLE.COM_ --force
+
+**Note that the above test certificate would Issue ECC certificates which may get stored in your directory `/home/CPANEL_USERNAME/.acme.sh/domain.com_ecc`, and may cause your SSL issued but not working**
+Instead, use this method to test certificates for (RSA2048),(RSA3072) or (RSA4096)
+
+   
+    acme.sh --issue --webroot ~/public_html -d example.com -d www.example.com --keylength 2048 --force
 
 This re-issues the certificate as a real, trusted SSL certificate, rather than a test one from the [staging environment](https://letsencrypt.org/docs/staging-environment/).
 
