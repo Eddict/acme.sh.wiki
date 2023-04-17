@@ -89,7 +89,7 @@ docker  exec \
 
 #### 5. All together, docker compose example:
 
-```
+```yaml
 version: '3.4'
 services:
   web:
