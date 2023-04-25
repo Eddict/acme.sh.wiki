@@ -1670,8 +1670,6 @@ Please report any bugs/issues regarding the Nanelo DNS Integration [here](https:
 
 ## 157. Use Google Domains DNS API
 
-PENDING Pull Request: https://github.com/acmesh-official/acme.sh/pull/4542
-
 Visit https://domains.google.com/registrar/ and click "Manage" on the domain. Then, in the Security settings, generate an access token for the ACME DNS API. Save this access token as it is only displayed once.
 
 ```sh
