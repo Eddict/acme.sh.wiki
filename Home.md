@@ -9,6 +9,9 @@ Here is the wiki page for acme.sh
 
 https://github.com/acmesh-official/acme.sh/wiki/How-to-install
 
+Docker install:
+https://github.com/acmesh-official/acme.sh/wiki/Run-acme.sh-in-docker
+
 ## 2.  How to use in Proxmox ?
 
 After installation,
