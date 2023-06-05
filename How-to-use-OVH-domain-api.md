@@ -78,6 +78,7 @@ All the supported regions:
 * `soyoustart-eu`
 * `soyoustart-ca`
 
+If your region is not specified then you can specify a full API URL like: `export OVH_END_POINT="https://eu.api.ovh.com/1.0"`
 
 # Advanced Usage
 
