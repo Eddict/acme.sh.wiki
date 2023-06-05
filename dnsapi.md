@@ -102,7 +102,7 @@ Ok, let's issue a cert now:
 The `PDNS_Url`, `PDNS_ServerId`, `PDNS_Token` and `PDNS_Ttl` will be saved in `~/.acme.sh/account.conf` and will be reused when needed.
 
 
-## 6. Use OVH/kimsufi/soyoustart/runabove API to automatically issue cert
+## 6. Use OVH, Kimsufi, So you Start API to automatically issue cert
 
 https://github.com/Neilpang/acme.sh/wiki/How-to-use-OVH-domain-api
 
