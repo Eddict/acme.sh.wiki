@@ -12,6 +12,9 @@ export OVH_AK="your application key"
 # application secret
 export OVH_AS="your application secret"
 
+# consumer key
+export OVH_CK="your consumer key"
+
 acme.sh --issue -d   mydomain.com   --dns   dns_ovh --server letsencrypt
 
 ```
