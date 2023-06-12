@@ -4,9 +4,8 @@
 ### Option 1
 https://eu.api.ovh.com/createApp/
 Then wait for acme.sh to output the validation required to create the consumer key
-### Option 2
 
-## 2. Set api key and api secret.
+### Option 2
 https://www.ovh.com/auth/api/createToken
 And use this settings
 * GET /auth/time
@@ -17,6 +16,8 @@ And use this settings
 * POST /domain/zone/*/refresh
 * PUT /domain/zone/*/record/*
 * DELETE /domain/zone/*/record/*
+
+## 2. Set api key and api secret.
 
 ```
 # application key
