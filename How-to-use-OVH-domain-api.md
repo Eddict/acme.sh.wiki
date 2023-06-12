@@ -4,7 +4,7 @@
 ### Option 1
 https://eu.api.ovh.com/createApp/
 
-Watch out the acme.sh output and copy/paste the validation URL. It's required to create the consumer key
+Watch out the acme.sh output and copy/paste the validation URL. See [Step 3](https://github.com/acmesh-official/acme.sh/wiki/How-to-use-OVH-domain-api#3-authentication-the-api-key)
 
 ### Option 2
 https://www.ovh.com/auth/api/createToken
