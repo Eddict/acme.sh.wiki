@@ -15,8 +15,8 @@ And use hereafter settings
 * GET /domain/zone/*/record
 * POST /domain/zone/*/record
 * POST /domain/zone/*/refresh
-* PUT /domain/zone/*/record/*
-* DELETE /domain/zone/*/record/*
+* PUT /domain/zone/\*/record/\*
+* DELETE /domain/zone/\*/record/\*
 
 ## 2. Set api key and api secret.
 
