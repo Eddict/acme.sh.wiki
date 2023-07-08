@@ -17,7 +17,7 @@ These commands use the OpenWrt [`uci` command](https://wiki.openwrt.org/doc/uci)
 
 ```
 uci set uhttpd.main.redirect_https=1
-uci commit
+uci commit uhttpd
 /etc/init.d/uhttpd restart
 ```
 
