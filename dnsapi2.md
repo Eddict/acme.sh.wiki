@@ -49,7 +49,6 @@
 - [124. Use Simply.com API](#dns_simply)
 - [125. Use World4You API](#dns_world4you)
 - [126. Use Scaleway API](#dns_scaleway)
-- [127 First you need to login to your LS account to get your API Key.](#dns_ls)
 - [128. Use RackCorp API](#dns_rackcorp)
 - [129. Using the IONOS domain API](#dns_ionos)
 - [130. Using the Porkbun API](#dns_porkbun)
