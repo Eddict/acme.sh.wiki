@@ -120,7 +120,6 @@ If your DNS provider doesn't provide API access, you can use our [DNS alias mode
 - <a name="dns_simply"/> [124. Use Simply.com API](https://github.com/acmesh-official/acme.sh/wiki/dnsapi2#dns_simply)
 - <a name="dns_world4you"/> [125. Use World4You API](https://github.com/acmesh-official/acme.sh/wiki/dnsapi2#dns_world4you)
 - <a name="dns_scaleway"/> [126. Use Scaleway API](https://github.com/acmesh-official/acme.sh/wiki/dnsapi2#dns_scaleway)
-- <a name="dns_ls"/> [127 First you need to login to your LS account to get your API Key.](https://github.com/acmesh-official/acme.sh/wiki/dnsapi2#dns_ls)
 - <a name="dns_rackcorp"/> [128. Use RackCorp API](https://github.com/acmesh-official/acme.sh/wiki/dnsapi2#dns_rackcorp)
 - <a name="dns_ionos"/> [129. Using the IONOS domain API](https://github.com/acmesh-official/acme.sh/wiki/dnsapi2#dns_ionos)
 - <a name="dns_porkbun"/> [130. Using the Porkbun API](https://github.com/acmesh-official/acme.sh/wiki/dnsapi2#dns_porkbun)
@@ -151,6 +150,7 @@ If your DNS provider doesn't provide API access, you can use our [DNS alias mode
 - <a name="dns_ipv64"/> [155. Use IPv64 DNS API](https://github.com/acmesh-official/acme.sh/wiki/dnsapi2#dns_ipv64)
 - <a name="dns_nanelo"/> [156. Use Nanelo DNS API](https://github.com/acmesh-official/acme.sh/wiki/dnsapi2#dns_nanelo)
 - <a name="dns_googledomains"/> [157. Use Google Domains DNS API](https://github.com/acmesh-official/acme.sh/wiki/dnsapi2#dns_googledomains)
+- <a name="dns_dnsexit"/> [158. Use DNSExit API](https://github.com/acmesh-official/acme.sh/wiki/dnsapi2#dns_dnsexit)
 - <a name="dns_myapi"/> [Use custom API](https://github.com/acmesh-official/acme.sh/wiki/dnsapi2#dns_myapi)
 - <a name="dns_lexicon"/> [Use lexicon DNS API](https://github.com/acmesh-official/acme.sh/wiki/dnsapi2#dns_lexicon)
 
