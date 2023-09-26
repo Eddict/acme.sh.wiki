@@ -7,8 +7,8 @@ https://eu.api.ovh.com/createApp/
 Watch out the acme.sh output and copy/paste the validation URL. See [Step 3](https://github.com/acmesh-official/acme.sh/wiki/How-to-use-OVH-domain-api#3-authentication-the-api-key)
 
 ### Option 2
-https://www.ovh.com/auth/api/createToken
-And use hereafter settings
+If you already have created an application and know its secret (application secret) open the link https://www.ovh.com/auth/api/createToken
+and use hereafter settings
 * GET /auth/time
 * GET /domain
 * GET /domain/zone/*
