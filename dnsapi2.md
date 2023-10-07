@@ -771,6 +771,8 @@ To issue a cert:
 
 The `Arvan_Token` will be saved in `~/.acme.sh/account.conf` and will be reused when needed.
 
+Report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issues/2796)
+
 
 <a name="dns_joker"/>
 
