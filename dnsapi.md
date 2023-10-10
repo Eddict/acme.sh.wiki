@@ -1579,6 +1579,7 @@ Report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issu
 <a name="dns_online" />
 
 ## 65. Use Online API
+**Note:** the online.net was renamed to scaleway.com and is the same as one.com
 
 First, you'll need to retrieve your online.net API key, which is available under https://console.online.net/en/api/access
 
