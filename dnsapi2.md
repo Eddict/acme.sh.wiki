@@ -1425,8 +1425,7 @@ Report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issu
 
 ## 133. Using Oracle Cloud Infrastructure DNS
 
-See: <https://github.com/acmesh-official/acme.sh/wiki/Using-Oracle-Cloud-Infrastructure-DNS>
-
+See: https://github.com/acmesh-official/acme.sh/wiki/How-to-use-Oracle-Cloud-Infrastructure-DNS
 
 <a name="dns_hostline"/>
 
