@@ -8,7 +8,7 @@ Setup and run acme.sh on your [OpenWrt](https://openwrt.org) router and have HTT
 
 If you want to use DNS-based certificate verification, also install the DNS providers:
 
-`opkg install acme-dnsapi`
+`opkg install acme-acmesh-dnsapi`
 
 ### Step 2: Configure Web Server
 Here we'll tell uhttpd redirect to HTTPS.
