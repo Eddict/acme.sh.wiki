@@ -58,4 +58,5 @@ from: [https://cygwin.com/](https://cygwin.com/)
 ## 5. License
 
 Copyright: acme.sh wiki contributors
+
 License: GNU General Public License version 3 or any later version
