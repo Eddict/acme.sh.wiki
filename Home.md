@@ -4,7 +4,6 @@ https://wiki.acme.sh
 
 Here is the wiki page for acme.sh
 
-
 ## 1. How to install
 
 https://github.com/acmesh-official/acme.sh/wiki/How-to-install
@@ -56,3 +55,7 @@ from: [https://cygwin.com/](https://cygwin.com/)
 4) A scheduler task will be installed in your Windows scheduler to renew your certs.
 
 
+## 5. License
+
+Copyright: acme.sh wiki contributors
+License: GNU General Public License version 3 or any later version
