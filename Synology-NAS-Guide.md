@@ -54,6 +54,7 @@ export CERT_DNS="dns_cf"
 
 ## Deploy the default certificate
 We will use the [Synology DSM deployhook](https://github.com/acmesh-official/acme.sh/wiki/deployhooks#20-deploy-the-certificate-to-synology-dsm) to deploy our certificate. This will override the default certificate (if you haven't set any description for it), you can learn how to create new certificates to be used for other services later in this section.
+
 **The commands in the code block in this section assume you are still working in the same terminal and executed necessary commands described above.**
 
 ### Deploy with temp or existing admin user
