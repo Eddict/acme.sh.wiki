@@ -2081,7 +2081,7 @@ Report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issu
 
 ## 162. Use West.cn API
 
-Please visit https://www.west.cn/manager/API/APIconfig.asp to obtain the Plaint API key.
+Please visit https://www.west.cn/manager/API/APIconfig.asp to obtain the Plaint API key.   
 `<Your Encryption APIKey> = md5(<Your Plaint APIKey>)`
 ```sh
 export WEST_Username="<Your Username>"
