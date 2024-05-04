@@ -239,7 +239,7 @@ The `DP_Id` and `DP_Key` will be saved in `~/.acme.sh/account.conf` and will be 
 
 ## 4. Use GoDaddy.com domain API to automatically issue cert
 
-Only possible if you have more than 10 domains or a Discount Domain Club subscription! See [Reddit] (https://www.reddit.com/r/godaddy/comments/1chs1j8/godaddy_access_denied_via_apicall/) 
+Only possible if you have more than 10 domains or a Discount Domain Club subscription! See [Reddit](https://www.reddit.com/r/godaddy/comments/1chs1j8/godaddy_access_denied_via_apicall/) 
 
 First you need to login to your GoDaddy account to get your API Key and Secret.
 
