@@ -216,7 +216,7 @@ Any environment variables that were set and used when issuing the certificate wi
 ## 2. DNSPod.cn Option:
 
 The DNSPod.cn Domain API option requires that you first login to your account to get a DNSPod API Key and ID.
-> The DNSPod API Key refers to the `DNSPod Token` found under `API Keys` in my account settings.
+> The DNSPod API Key refers to the `DNSPod Token` found under `API Keys` in my account settings on the https://dnspod.cn.
 
 ```sh
 export DP_Id="<id>"
