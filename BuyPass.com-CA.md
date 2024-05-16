@@ -1,6 +1,15 @@
 See https://github.com/Neilpang/acme.sh/pull/1989
 
 Thanks to  [www.buypass.com](https://www.buypass.com/)
+> Buypass Go SSL is the name of the SSL certificate you will obtain from Buypass CA using the Buypass ACME API. This is a Domain Validated (DV) certificate.
+> 
+> Advantages
+> 
+> * free certificate
+> * automatic issuance and renewal of certificates - no user action required
+> * certificate lifetime is 180 days
+> * certificate from a Norwegian publicly trusted CA
+> * trusted by all major browser vendors
 
 https://www.buypass.com/ssl/resources/go-ssl-technical-specification
 
