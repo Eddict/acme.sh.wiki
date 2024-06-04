@@ -95,7 +95,7 @@ When we want to use HTTPS to deploy the new certificate and connect to "localhos
 # export SYNO_HOSTNAME="localhost" # Specify if not using on localhost
 export SYNO_SCHEME="https"
 export SYNO_PORT="5001"
-$ ./acme.sh --deploy --insecure --home . -d "$CERT_DOMAIN" --deploy-hook synology_dsm
+./acme.sh --deploy --insecure --home . -d "$CERT_DOMAIN" --deploy-hook synology_dsm
 ```
 
 Additionally, if you are using temp admin method to deploy, to prevent confusion, the value of `SYNO_HOSTNAME` must targets to current local machine (can be `localhost` or `127.0.0.1`), however if your custom SYNO_HOSTNAME does indeed target to current local machine, you should execute `export SYNO_LOCAL_HOSTNAME=1` before deploying.
