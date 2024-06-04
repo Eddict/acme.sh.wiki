@@ -575,7 +575,8 @@ The `CY_Username`, `CY_Password` and `CY_OTP_Secret` will be saved in `~/.acme.s
 
 ## 17. Use Domain-Offensive/Resellerinterface/Domainrobot API
 
-~~Removed~~
+~~Removed~~  
+See [60. Use do.de API](#dns_doapi) instead
 
 
 <a name="dns_gandi_livedns" />
