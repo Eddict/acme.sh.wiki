@@ -1368,7 +1368,7 @@ Report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issu
 
 ## 130. Using the Porkbun API
 
-Read [Getting Started](https://porkbun.com/api/json/v3/documentation) to learn how to create an API key.
+You must first log in to your Porkbun domain management dashboard and enable API access under details for your domain. Read [Getting Started](https://porkbun.com/api/json/v3/documentation) to learn how to create an API key.
 Export your credentials as environment variables:
 
 ```sh
