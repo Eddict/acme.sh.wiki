@@ -801,7 +801,7 @@ export DuckDNS_Token="<token>"
 
 Ok, let's issue a cert now:
 ```
-acme.sh --issue --dns dns_duckdns -d mydomain.duckdns.org -d *.mydomain.duckdns.org
+acme.sh --issue --dns dns_duckdns -d mydomain.duckdns.org
 ```
 
 
