@@ -70,7 +70,7 @@ docker run --rm  -itd  \
   neilpang/acme.sh daemon
 ```
 
-Or run acme.sh by using `Docker Compose`:
+Or run acme.sh by using `Docker Compose`.
 
 Edit `docker-compose.yml`:
 
