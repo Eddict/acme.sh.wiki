@@ -69,7 +69,11 @@ docker run --rm  -itd  \
   --name=acme.sh \
   neilpang/acme.sh daemon
 ```
+
 Or run acme.sh by using `Docker Compose`:
+
+Edit `docker-compose.yml`:
+
 ```yaml
 services:
   acme-sh:
@@ -83,6 +87,8 @@ services:
     tty: true
     restart: no
 ```
+
+Then run acme.sh:
 
 ```sh
 docker compose up -d
