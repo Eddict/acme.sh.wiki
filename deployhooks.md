@@ -1034,7 +1034,7 @@ $ export Ali_Key="foo"
 $ export Ali_Secret="bar"
 ```
 
-Notice that，this access key pair will be shared with other Alibaba Cloud features in acme.sh (eg. `dns_ali` in DNS API).
+Notice that, this access key pair will be shared with other Alibaba Cloud features in acme.sh (eg. `dns_ali` in DNS API).
 
 After having the preparation, you can deploy certificate by following command:
 
