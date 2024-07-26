@@ -1014,10 +1014,10 @@ $ export Ali_Secret="bar"
 $ acme.sh --deploy -d example.com --deploy-hook ali_cdn
 ```
 
-假如您部署的证书为泛域名证书，您还需要设置 `DEPLOY_ALI_CDN_DOMAIN` 变量，指定实际需要部署的域名：
+假如您使用多域名或泛域名证书，您可能需要设置 `DEPLOY_ALI_CDN_DOMAIN` 变量，指定想要部署的域名（请注意泛域名前面的点）：
 
 ```sh
-$ export DEPLOY_ALI_CDN_DOMAIN="cdn.example.com"
+$ export DEPLOY_ALI_CDN_DOMAIN=".example.com"
 $ acme.sh --deploy -d example.com --deploy-hook ali_cdn
 ```
 
@@ -1048,11 +1048,11 @@ After having the preparation, you can deploy certificate by following command:
 $ acme.sh --deploy -d example.com --deploy-hook ali_cdn
 ```
 
-(Optional), If you are using wildcard certificate,
-you may need export `DEPLOY_ALI_CDN_DOMAIN` to specify which domain you want to update:
+(Optional), If you are using a certificate with multiple domains or wildcard domains,
+you may need to export `DEPLOY_ALI_CDN_DOMAIN` to specify the domain to update (please note the leading dot for wildcard domains):
 
 ```sh
-$ export DEPLOY_ALI_CDN_DOMAIN="cdn.example.com"
+$ export DEPLOY_ALI_CDN_DOMAIN=".example.com"
 $ acme.sh --deploy -d example.com --deploy-hook ali_cdn
 ```
 
