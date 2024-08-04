@@ -123,7 +123,7 @@ In DSM control panel, open the 'Task Scheduler' and create a new scheduled task 
 
 ```sh
 # renew certificates 
-./acme.sh --cron --home .
+/usr/local/share/acme.sh/acme.sh --cron --home /usr/local/share/acme.sh
 ```
 
 ## Fix a broken environment after Synology DSM upgrade
