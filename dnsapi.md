@@ -1199,6 +1199,9 @@ https://github.com/joohoi/acme-dns
 
 The credentials will be saved in `~/.acme.sh/account.conf` and will be reused when needed.
 
+Note:
+There's another acme-dns client, whih is not shell only, but supports multi-domain and multiple acme-dns server with a single certificate.
+If Python is no issue for acme.sh setup, the have a look at https://github.com/maddes-b/acme-dns-client-2
 
 <a name="dns_tele3" />
 
