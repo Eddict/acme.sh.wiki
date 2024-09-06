@@ -4,7 +4,7 @@
 ```
 [Unit]
 Description=Renew Let's Encrypt certificates using acme.sh
-After=network-online.target
+After=network-online.target nss-lookup.target
 
 [Service]
 Type=oneshot
