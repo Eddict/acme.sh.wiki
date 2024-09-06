@@ -8,6 +8,7 @@ After=network-online.target
 
 [Service]
 Type=oneshot
+SyslogIdentifier=acme.sh
 # --home's argument should be where the acme.sh script resides.
 ExecStart=/path/to/acme.sh --cron --home /path/to/acme.sh
 ```
