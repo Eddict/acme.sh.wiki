@@ -91,7 +91,7 @@
 - [167. Use Yandex 360 for Business DNS API](#dns_yandex360)
 - [168. Use HE DNS DDNS API](#dns_he_ddns)
 - [169. Using the IONOS Cloud DNS API](#dns_ionos_cloud)
-- [170. Use omg.lol](#dns_omglol)
+- [170. Use omg.lol API](#dns_omglol)
 - [Use custom API](#dns_myapi)
 - [Use lexicon DNS API](#dns_lexicon)
 
