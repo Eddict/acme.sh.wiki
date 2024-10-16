@@ -2339,7 +2339,7 @@ export OMG_Address="your_omg.lol_address" # Leading '@' not required
 
 Please report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issues/5299)
 
-<a name="dns_myapi"/>
+<a name="dns_pmiab"/>
 
 ## 171. Use Power-Mailinabox
 
