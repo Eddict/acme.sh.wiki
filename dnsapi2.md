@@ -93,6 +93,7 @@
 - [169. Using the IONOS Cloud DNS API](#dns_ionos_cloud)
 - [170. Use omg.lol API](#dns_omglol)
 - [171. Use Power-MailinaBox](#dns_pmiab)
+- [172. Use Technitium DNS Server API](#dns_technitium)
 - [Use custom API](#dns_myapi)
 - [Use lexicon DNS API](#dns_lexicon)
 
@@ -2361,6 +2362,21 @@ To issue a cert:
 The `PMIAB_Username`, `PMIAB_Password` and `PMIAB_Server` will be saved in `~/.acme.sh/account.conf` and will be reused when needed.
 
 Report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issues/2550)
+
+## 172. Use Technitium DNS Server API
+
+If your Domain is hosted on your (own) Technitium DNS Server, 
+then 
+```sh
+export Technitium_Server=url.of.your.name.server # like ns1.example.com
+export Technitium_Token=API_TOKEN
+``` 
+Then issue a cert:
+```sh
+./acme.sh --issue --dns dns_technitium -d example.com -d *.example.com
+```
+
+Report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issues/6116)
 
 ## Use custom API
 
