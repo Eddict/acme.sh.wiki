@@ -57,7 +57,7 @@ Let's run acme.sh as a daemon, a difference with the above link is that we mount
 
 ```sh
 docker run --rm  -itd  \
-  -v "$(pwd)/out":/acme.sh  \
+  -v "$(pwd)/acmeout":/acme.sh  \
   --net=host \
   --name=acme.sh \
   -v /var/run/docker.sock:/var/run/docker.sock \
