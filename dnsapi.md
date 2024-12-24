@@ -1089,7 +1089,7 @@ The account number in the control panel can be seen in the upper right corner on
 
 The service user name can be seen in the control panel: https://my.selectel.ru/iam/users_management/users?type=service
 
-The password can only be viewed when creating a user, or only changed to a new one.
+The user password can only be viewed when creating a user, or only changed to a new one.
 
 Ok, let's issue a cert now:
 ```sh
