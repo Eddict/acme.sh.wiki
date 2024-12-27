@@ -1,4 +1,4 @@
-SSL.com is providing free 90 days certs. 
+SSL.com is providing free 104 days certs. 
 
 The cert can only contain one domain and its `www` sub domain.
 
