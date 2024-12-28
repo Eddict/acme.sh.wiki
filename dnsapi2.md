@@ -95,7 +95,7 @@
 - [171. Use Power-MailinaBox](#dns_pmiab)
 - [172. Use Technitium DNS Server API](#dns_technitium)
 - [173. Use ZoneEdit DNS API](#dns_zoneedit)
-- [174. Use Anikeen DNS API](#dns_anikeen)
+- [174. Use Anikeen Cloud DNS API](#dns_anikeen)
 - [Use custom API](#dns_myapi)
 - [Use lexicon DNS API](#dns_lexicon)
 
