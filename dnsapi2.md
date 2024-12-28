@@ -2385,7 +2385,7 @@ Report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issu
 
 <a name="dns_anikeen"/>
 
-## 174. Use Anikeen DNS API
+## 174. Use Anikeen Cloud DNS API
 
 This uses Anikeen DNS API for [Anikeen Cloud](https://anikeen.cloud) dns service.
 
