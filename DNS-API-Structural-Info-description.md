@@ -105,4 +105,6 @@ Now execute it and stored result to info.txt file:
 
     sh ./dns_info.sh > info.txt
 
-The resulted file has size of 39Kb bytes and gzipped it's about 10Kb.
+The resulted file has size of 40Kb bytes and gzipped it's about 10Kb.
+
+See example of how to parse it in JavaScript: https://github.com/yurt-page/acmesh-parse-dnsapi-info
