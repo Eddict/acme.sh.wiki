@@ -1015,7 +1015,7 @@ Report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issu
 
 ---------
 
-
+<a name="dns_shellrent"/>
 
 ## 113. Use Shellrent API
 
@@ -2495,6 +2495,8 @@ For wildcard certificate use:
 
 
 Report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issues/6200)
+
+<a name="dns_myapi"/>
 
 ## Use custom API
 
