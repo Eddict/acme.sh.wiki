@@ -69,7 +69,7 @@ docker run --rm  -itd  \
 ```sh
 docker  exec \
     -e CF_Email=xxx@exmaple.com \
-    -e CF_Key=xxxxxxxxxx  \
+    -e CF_Token=xxxxxxxxxx  \
     acme.sh --issue -d example.com  --dns dns_cf
 ```
 
