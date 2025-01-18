@@ -2458,7 +2458,7 @@ Report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issu
 
 <a name="dns_beget"/>
 
-## 177. Use Beget.com DNS API *(merge request pending)*
+## 177. Use Beget.com DNS API
 
 This uses [Beget.com](https://beget.com/) DNS API.
 
