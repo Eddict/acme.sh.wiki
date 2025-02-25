@@ -2525,7 +2525,7 @@ To issue your certificate run:
 > FreeMyIP does not support setting multiple TXT record for the same subdomain.
 > Apply for a certificate one domain at a time
 
-Report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issues/{XXXX})
+Report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issues/6247)
 
 <a name="dns_myapi"/>
 
