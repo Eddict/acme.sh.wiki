@@ -2528,7 +2528,7 @@ To issue your certificate run:
 
 Report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issues/6247)
 
-<a name="dns_freemyip"/>
+<a name="dns_area7"/>
 
 ## 179. Use area-7 DNS API
 
