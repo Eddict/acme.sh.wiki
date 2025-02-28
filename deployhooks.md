@@ -1124,4 +1124,4 @@ Although these notes only mention Unleashed, the deploy hook also supports Rucku
 
 ## 36. Deploying to multiple services with the same hooks
 > [!WARNING]
-> Pending changes from PR! The Wiki will be updated soon.
+> Pending changes from PR [#6241](https://github.com/acmesh-official/acme.sh/pull/6241)! The Wiki will be updated soon.
