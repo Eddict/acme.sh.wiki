@@ -52,7 +52,7 @@ If you want to use a much more restrictive AWS policy, use the following:
          "Effect": "Allow",
          "Action": [
             "route53:GetHostedZone",
-            "route53:ListResourceRecordSets",
+            "route53:ListResourceRecordSets"
          ],
          "Resource": "arn:aws:route53:::hostedzone/<ZONE-ID>"
       },
