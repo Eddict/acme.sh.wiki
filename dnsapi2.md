@@ -2605,6 +2605,7 @@ To issue your certificate run:
 ```sh
 ./acme.sh --issue --dns dns_netim -d example.domain.com
 ```
+Report bugs at https://github.com/acmesh-official/acme.sh/issues/6273
 
 <a name="dns_myapi"/>
 
