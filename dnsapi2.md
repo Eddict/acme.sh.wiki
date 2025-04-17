@@ -2690,7 +2690,7 @@ To issue your certificate run:
 ./acme.sh --issue --server letsencrypt --dns dns_edgecenter -d example.com
 ```
 
-Report bugs at https://github.com/acmesh-official/acme.sh/issues/6310
+Report bugs at https://github.com/acmesh-official/acme.sh/issues/6313
 
 
 <a name="dns_myapi"/>
