@@ -2651,8 +2651,8 @@ To issue your certificate run:
 ```
 Report bugs at https://github.com/acmesh-official/acme.sh/issues/6304
 
-<a name="dns_spaceship"/>
 
+<a name="dns_edgecenter"/>
 
 ## 183. Use Edgecenter DNS API
 
