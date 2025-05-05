@@ -139,3 +139,13 @@ or manually add below line into /root/.profile
 ```sh
 . "/usr/local/share/acme.sh/acme.sh.env"
 ```
+
+# Enable auto upgrading
+
+Enable [auto upgrade](https://github.com/acmesh-official/acme.sh?tab=readme-ov-file#14-how-to-upgrade-acmesh):
+
+`acme.sh --upgrade --auto-upgrade`
+
+Disable auto upgrade:
+
+`acme.sh --upgrade --auto-upgrade 0`
