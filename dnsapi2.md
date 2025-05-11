@@ -106,6 +106,7 @@
 - [182. Use Spaceship DNS API](#dns_spaceship)
 - [183. Use Edgecenter DNS API](#dns_edgecenter)
 - [184. Use EfficienIP DNS API](#dns_efficientip)
+- [185. Use WEXBO DNS API](#dns_wexbo)
 - [Use custom API](#dns_myapi)
 - [Use lexicon DNS API](#dns_lexicon)
 
@@ -2725,6 +2726,21 @@ Then you can issue your certificates with:
 The `EfficientIP_Creds`, `EfficientIP_Server` and other settings will be saved in `~/.acme.sh/account.conf` and will be reused when needed.
 
 Report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issues/6325)
+
+<a name="dns_wexbo"/>
+
+## 118. Use WEXBO DNS API
+Obtain an API token from https://admin.wexbo.com/addons/api/
+```sh
+export WEXBO_TOKEN="..."
+```
+
+To issue a cert:
+```sh
+./acme.sh --issue --dns dns_wexbo -d example.com -d *.example.com
+```
+
+Report any bugs or issues [here](https://github.com/acmesh-official/acme.sh/issues/6349)
 
 <a name="dns_myapi"/>
 
